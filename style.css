@@ -1,0 +1,51 @@
+.tshop,
+.hedbut{
+    color: black;
+    padding: 6px 20px;
+    font-weight: 600;
+    border-radius: 30px;
+    transition: all ease 0.3s;
+    cursor: pointer;
+}
+
+.hedbut:hover{
+    background-color: rgb(0, 0, 0);
+    color: white;
+}
+
+.tshop{
+    border: 0.5px solid rgb(207, 207, 207);
+    padding: 10px 40px;
+    position: relative;
+    overflow: hidden;
+    z-index: 1;
+    color: white;
+}
+
+.tshop::after{
+    width: 0%;
+    background-color: white;
+    position: absolute;
+    content: '';
+    height: 100%;
+    left: 0;
+    bottom: 0;
+    transition: all ease 0.3s;
+    z-index: -1;
+}
+
+.tshop:hover::after{
+    width: 100%;
+}
+
+.tshop:hover{
+color: black;
+}
+
+.cont{
+    height: 400px;
+    width: 400px;
+    background-color: white;
+    border-radius: 10px;
+    position: absolute;
+}
